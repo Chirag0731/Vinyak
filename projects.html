@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Vinayak Construction & Renovation — Brampton, Ontario</title>
+  <meta name="description" content="Browse the project portfolio of Vinayak Construction & Renovation — residential builds, kitchen renovations, commercial fit-outs, and custom homes in Brampton and the GTA." />
+  <meta name="keywords" content="construction portfolio Brampton, renovation projects Ontario, home build gallery, commercial renovation projects" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ====== NAV ====== -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <div class="logo-text">
+        <span class="brand">Vinayak</span>
+        <span class="tagline">Construction & Renovation</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:6478643108" class="btn btn-primary nav-cta">Call Now</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ====== PAGE HERO ====== -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Projects</span>
+      </div>
+      <h1>Our Work Speaks<br/>for Itself</h1>
+      <p>A selection of residential, renovation, commercial, and custom projects completed across Brampton and the GTA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FILTER TABS ====== -->
+<section style="padding:2.5rem 0;background:var(--off-white);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;" id="filterTabs">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="residential">Residential</button>
+      <button class="filter-btn" data-filter="renovation">Renovations</button>
+      <button class="filter-btn" data-filter="commercial">Commercial</button>
+      <button class="filter-btn" data-filter="custom">Custom Builds</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.filter-btn {
+  padding: 10px 20px;
+  border: 1.5px solid var(--border);
+  background: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: var(--text-mid);
+  transition: all 0.25s ease;
+}
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+.project-item {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.project-item.hidden {
+  display: none;
+}
+</style>
+
+<!-- ====== MAIN GALLERY ====== -->
+<section class="section">
+  <div class="container">
+
+    <!-- FEATURED ROW -->
+    <div style="margin-bottom:1.5px;" class="project-item" data-category="custom">
+      <div class="project-card featured" style="height:520px;">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400&q=80" alt="Ravine Estate Custom Home Build" loading="lazy" />
+        <div class="project-overlay">
+          <span class="project-tag">Custom Build — Flagship Project</span>
+          <div class="project-name" style="font-size:2rem;">Ravine Estate — Brampton</div>
+          <div class="project-location" style="font-size:0.85rem;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Brampton, Ontario &nbsp;|&nbsp; 4,800 sq ft &nbsp;|&nbsp; Completed 2024
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GRID ROW 1 -->
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5px;margin-bottom:1.5px;" class="proj-grid-3">
+      <div class="project-item" data-category="renovation">
+        <div class="project-card" style="height:340px;">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80" alt="Modern Kitchen Remodel" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Kitchen Renovation</span>
+            <div class="project-name">Modern Kitchen Remodel</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Mississauga, ON
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-item" data-category="commercial">
+        <div class="project-card" style="height:340px;">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Office Fit-Out" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Commercial</span>
+            <div class="project-name">Corporate Office Fit-Out</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Brampton, ON
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-item" data-category="residential">
+        <div class="project-card" style="height:340px;">
+          <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=700&q=80" alt="Residential New Build" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <div class="project-name">Detached Home Build</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Brampton, ON
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GRID ROW 2: wide + narrow -->
+    <div style="display:grid;grid-template-columns:2fr 1fr;gap:1.5px;margin-bottom:1.5px;" class="proj-grid-2a">
+      <div class="project-item" data-category="renovation">
+        <div class="project-card" style="height:380px;">
+          <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1000&q=80" alt="Luxury Bathroom Renovation" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Bathroom Renovation</span>
+            <div class="project-name">Luxury Master Ensuite</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Oakville, ON
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-item" data-category="residential">
+        <div class="project-card" style="height:380px;">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80" alt="Residential construction" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <div class="project-name">Semi-Detached Build</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Caledon, ON
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GRID ROW 3 -->
+    <div style="display:grid;grid-template-columns:1fr 2fr;gap:1.5px;margin-bottom:1.5px;" class="proj-grid-2b">
+      <div class="project-item" data-category="commercial">
+        <div class="project-card" style="height:360px;">
+          <img src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=600&q=80" alt="Retail Renovation" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Commercial</span>
+            <div class="project-name">Retail Storefront Renovation</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Brampton, ON
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-item" data-category="custom">
+        <div class="project-card" style="height:360px;">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1000&q=80" alt="Custom luxury home" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Custom Build</span>
+            <div class="project-name">Luxury Lakeside Residence</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Georgetown, ON
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GRID ROW 4 -->
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5px;" class="proj-grid-3">
+      <div class="project-item" data-category="renovation">
+        <div class="project-card" style="height:300px;">
+          <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&q=80" alt="Basement Renovation" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Basement Finishing</span>
+            <div class="project-name">Legal Basement Suite</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Brampton, ON
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-item" data-category="renovation">
+        <div class="project-card" style="height:300px;">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600&q=80" alt="Interior renovation" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Full Interior Reno</span>
+            <div class="project-name">Open Concept Conversion</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Etobicoke, ON
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-item" data-category="residential">
+        <div class="project-card" style="height:300px;">
+          <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?w=600&q=80" alt="New home construction" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <div class="project-name">New Home Development</div>
+            <div class="project-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Bolton, ON
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ====== PROJECT STATS ====== -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="250">0</span><span class="stat-plus">+</span></div>
+        <div class="stat-label">Total Projects</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="80">0</span><span class="stat-plus">+</span></div>
+        <div class="stat-label">Custom Builds</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="120">0</span><span class="stat-plus">+</span></div>
+        <div class="stat-label">Renovations</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span data-count="50">0</span><span class="stat-plus">+</span></div>
+        <div class="stat-label">Commercial Projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CTA ====== -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>Your Project Could Be Next</h2>
+        <p>Ready to bring your vision to life? Get in touch for a free, no-obligation consultation and quote.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+        <a href="tel:6478643108" class="btn btn-outline">Call (647) 864-3108</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-mark" style="width:40px;height:40px;">
+          <svg viewBox="0 0 24 24" style="width:20px;height:20px;" fill="#1A2332"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="logo-text">
+          <span class="brand">Vinayak Construction</span>
+          <span class="tagline">&amp; Renovation</span>
+        </div>
+        <p>Quality construction and renovation services in Brampton and across the Greater Toronto Area.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul class="footer-links">
+          <li><a href="services.html">Residential Construction</a></li>
+          <li><a href="services.html">Home Renovations</a></li>
+          <li><a href="services.html">Commercial Projects</a></li>
+          <li><a href="services.html">Custom Builds</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>(647) 864-3108</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>2 County Ct Blvd Suite 400<br />Brampton, ON L6W 4V1</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Vinayak Construction & Renovation. All rights reserved.</p>
+      <p>Brampton, Ontario, Canada</p>
+    </div>
+  </div>
+</footer>
+
+<div class="float-call">
+  <a href="tel:6478643108">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Now
+  </a>
+</div>
+
+<style>
+@media (max-width: 768px) {
+  .proj-grid-3,
+  .proj-grid-2a,
+  .proj-grid-2b { grid-template-columns: 1fr !important; }
+  .project-card.featured { height: 320px !important; }
+}
+</style>
+
+<script src="script.js"></script>
+<script>
+// Filter functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const tabs = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('.project-item');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      const filter = tab.dataset.filter;
+      items.forEach(item => {
+        if (filter === 'all' || item.dataset.category === filter) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>
